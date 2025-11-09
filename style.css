@@ -1,0 +1,481 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+:root{
+    --bgdobgsla: black;
+}
+
+body {
+    background-color: var(--bgdobgsla);
+    color: white;
+    font-family: "Lugrasimo", cursive;
+    overflow-x: hidden;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lugrasimo&display=swap');
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: url('https://cdn.wallpapersafari.com/68/41/tJ30uo.jpg') center/cover;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Metal Mania", system-ui;
+}
+
+#pags {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#pags a, #pags p {
+    color: white;
+    text-decoration: none;
+    font-size: 34px;
+    transition: 0.3s;
+}
+
+#pags a:hover {
+    color: #e40000;
+}
+
+#erapraserumsolessaporra {
+    font-size: 28px;
+}
+
+#nemseicomonomearisso {
+    margin-top: 20px;
+}
+
+#nemseicomonomearisso li{
+    font-size: 32px;
+    font-weight: lighter;
+    mix-blend-mode: color-dodge;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px 0;
+    transition: 0.3s;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -8px);
+}
+
+#contprincipal {
+    min-height: 80vh;
+    background: url('imgs/fireBG.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 50px;
+    font-family: "Metal Mania", system-ui;
+}
+
+#principal {
+    max-width: 90%;
+}
+
+#principal h1 {
+    font-size: 36px;
+}
+
+#principal h1 span {
+    color: #e40000;
+    font-size: 60px;
+}
+
+#principal p {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+#btnsprinciais {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+#vermais, #contato {
+    padding: 12px 30px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#vermais {
+    background: #ff0000;
+    color: white;
+    border: 3px solid #ff0000;
+}
+
+#vermais:hover {
+    background: #ad0000;
+    border-color: #ad0000;
+}
+
+#contato {
+    background: transparent;
+    color: white;
+    border: 3px solid white;
+}
+
+#contato:hover {
+    background: white;
+    color: black;
+}
+
+#fotosigmalmao img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 30px;
+}
+
+#sobremim {
+    background-color: #1A1A1A;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "Metal Mania", system-ui;
+}
+
+#sobremim h2 {
+    font-size: 30px;
+    line-height: 1.6;
+    max-width: 90%;
+    margin: 0 auto;
+    font-weight: lighter;
+}
+
+#habilidades {
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "Metal Mania", system-ui;
+}
+
+#conthabilidade {
+    background: url('imgs/habilidadeBG.png') center/cover;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+#conthabilidade h1 {
+    font-size: 78px;
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    margin-bottom: 30px;
+    font-weight: lighter;
+    mix-blend-mode: color-dodge;
+}
+
+#svgfdp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+#svgfdp svg {
+    width: 75px;
+    height: 75px;
+    mix-blend-mode: color-dodge;
+}
+
+#projetos {
+    background: url('imgs/projetoBG.png') center/cover;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#projetos h1 {
+    font-family: "Metal Mania", system-ui;
+    font-size: 68px;
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    margin-bottom: 30px;
+    font-weight: lighter;
+}
+
+#contProj {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#contProj img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+#contProj img:hover{
+    cursor: pointer;
+}
+
+#contProjTxt {
+    font-family: "Metal Mania", system-ui;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+#gitText {
+    margin-top: 40px;
+    font-size: 26px;
+}
+
+#gitText a {
+    color: #e40000;
+    text-decoration: none;
+}
+
+#gitText a:hover {
+    color: #720c22;
+}
+
+#pagCont {
+    background: url('imgs/contBg.png') center/cover;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#pagCont h1 {
+    font-family: "Metal Mania", system-ui;
+    font-size: 68px;
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    margin-bottom: 40px;
+    font-weight: lighter;
+}
+
+#contGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.lilCoiso {
+    background: #917637;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    mix-blend-mode: color-dodge;
+}
+
+.lilCoiso svg {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.lilCoiso h2 {
+    font-size: 48px;
+    font-family: "Metal Mania", system-ui;
+    margin-bottom: 10px;
+    font-weight: lighter;
+}
+
+.lilCoiso p, .lilCoiso a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #000;
+}
+
+footer h1 {
+    font-size: 46px;
+    border-bottom: 4px solid white;
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-family: "Metal Mania", system-ui;
+    font-weight: lighter;
+}
+
+footer p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    #pags {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.98);
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        transition: left 0.4s ease;
+        z-index: 999;
+    }
+
+    #pags.active {
+        left: 0;
+    }
+
+    #pags a, #pags p {
+        font-size: 24px;
+        padding: 10px 0;
+    }
+
+    #principal h1 {
+        font-size: 24px;
+    }
+
+    #principal h1 span {
+        font-size: 40px;
+    }
+
+    #principal p {
+        font-size: 18px;
+    }
+
+    #vermais, #contato {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    #fotosigmalmao img {
+        width: 180px;
+        height: 180px;
+    }
+
+    #conthabilidade h1, #projetos h1, #pagCont h1 {
+        font-size: 32px;
+    }
+
+    #contProj img {
+        width: 100px;
+        height: 100px;
+    }
+
+    #contProjTxt {
+        font-size: 20px;
+        gap: 15px;
+    }
+
+    .lilCoiso h2 {
+        font-size: 28px;
+    }
+
+    .lilCoiso p, .lilCoiso a {
+        font-size: 16px;
+    }
+
+    #sobremim h2{
+        font-size: 18px;
+    }
+
+    #gitText{
+        font-size: 16px;
+    }
+
+    footer p{
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    #pags a, #pags p {
+        font-size: 28px;
+    }
+
+    #principal h1 {
+        font-size: 32px;
+    }
+
+    #principal h1 span {
+        font-size: 50px;
+    }
+
+    #contProj img {
+        width: 200px;
+        height: 200px;
+    }
+
+    #contProjTxt {
+        font-size: 36px;
+        gap: 40px;
+    }
+
+    #contGrid {
+        max-width: 500px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    #contProj img {
+        width: 250px;
+        height: 250px;
+    }
+
+    #contProjTxt {
+        gap: 80px;
+    }
+}
+
+.dark-mode{
+    --bgdobgsla: white;
+    transition: 0.4s;
+  }
